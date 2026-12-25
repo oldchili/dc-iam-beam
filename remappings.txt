@@ -1,0 +1,5 @@
+forge-std/=lib/forge-std/src/
+dss-test/=lib/dss-test/src/
+dss-interfaces/=lib/dss-test/lib/dss-interfaces/src/
+src/=src/
+deploy/=deploy/
